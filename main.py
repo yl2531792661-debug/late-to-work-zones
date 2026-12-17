@@ -1,6 +1,7 @@
 """Late-to-work excuse for a make.fun bounty.
 
 Punctual in three time zones, betrayed by the fourth one.
+Revised: chose the version a manager could actually be told.
 """
 import os
 
